@@ -1,0 +1,21 @@
+{
+  "name": "static-express",
+  "version": "1.0.0",
+  "description": "static express",
+  "license": "ISC",
+  "author": "stuart vinson",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "nodemon"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
